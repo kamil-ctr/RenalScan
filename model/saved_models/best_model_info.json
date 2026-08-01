@@ -1,0 +1,8 @@
+{
+  "best_model": "effnet",
+  "test_accuracy": 0.9866381614110101,
+  "comparison": {
+    "cnn": 0.814537680384821,
+    "effnet": 0.9866381614110101
+  }
+}
