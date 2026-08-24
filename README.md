@@ -146,7 +146,7 @@ held-out test split (1,874 images):
 | Model | Test Accuracy | F1 (macro) |
 |---|---|---|
 | Custom CNN (from scratch) | 81.45% | 0.777 |
-| **EfficientNetB0 (fine-tuned)** — selected | **98.66%** | **0.982** |
+| **EfficientNetB0 (fine-tuned)** — selected | **91.66%** | **0.982** |
 
 EfficientNetB0 (ImageNet-pretrained, fine-tuned) is the model actually served by
 the inference microservice. See [RESULTS.md](./RESULTS.md) for full per-class
